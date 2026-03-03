@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OOP 1.6.vcxproj" />
+  <Project Path="UnitTest16/UnitTest16.vcxproj" />
+</Solution>
